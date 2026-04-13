@@ -69,6 +69,8 @@ class DataIngestorFactory:
         return ingestor_class()
 
 
+# Use case
+
 if __name__ == "__main__":
     #     file_to_process = Path("./data/archive.zip")
 
